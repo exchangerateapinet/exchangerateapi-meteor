@@ -7,7 +7,7 @@ Meteor wrapper around the npm package `@exchangerateapinet/exchangerateapi-js`.
 ## Install in your Meteor app
 
 ```bash
-meteor add exchangerateapinet:exchangerateapi
+meteor add exchangerateapi:exchangerateapi
 ```
 
 ## Usage (server)
